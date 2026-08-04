@@ -1,4 +1,4 @@
-<img width="100%" alt="deshopimage" src="#" />
+<img width="100%" alt="deshopimage" src="https://deshop.space/og-default.png" />
 
 </br>
 
