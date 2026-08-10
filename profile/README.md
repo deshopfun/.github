@@ -2,10 +2,10 @@
 
 </br>
 
-[Deshop](https://github.com/deshopfun/deshop)
+[Deshop](https://deshop.space)
 
 Decentralized cryptocurrency trading platform.
 
-[Docs](#)
+[Docs](https://docs.deshop.space)
 
 Official documentation, including product usage information and feature descriptions.
